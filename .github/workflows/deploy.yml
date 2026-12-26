@@ -38,6 +38,7 @@ jobs:
         working-directory: frontend
         env:
           VITE_API_URL: https://a11ynova.onrender.com/api
+          GITHUB_PAGES: 'true'
         run: npm run build
 
       - name: Upload website
